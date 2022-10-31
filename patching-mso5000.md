@@ -5,4 +5,4 @@ I bought the cheapest available model, which was also on sale at the time. Then 
 ridiculously long post on EEVBlog’s forum to piece together the answer. My hope is that this gist can
 stay updated with instructions.
 
-![](assets/SaleScreenshot.png|Rigol Sale Screenshot)
+![Rigol Sale Screenshot](assets/SaleScreenshot.png)
